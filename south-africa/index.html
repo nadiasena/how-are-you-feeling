@@ -17,7 +17,7 @@ section svg{height:48vh}
 <script src="stories.js"></script><script>
 const root=document.querySelector('main'),voice=window.speechSynthesis
 let i=0,read=false,words='',guess=''
-const boxes=[[0,70,418,510],[419,32,803,582],[804,110,1254,582],[0,605,404,1240],[405,598,820,1240],[822,727,1254,1240]]
+const boxes=[[0,70,418,582],[419,32,803,582],[804,110,1254,582],[0,605,404,1240],[405,598,820,1240],[822,727,1254,1240]]
 function art(j){
  const [x,y,right,bottom]=boxes[j],w=right-x,h=bottom-y
  return `<svg viewBox="${x-10} ${y-10} ${w+20} ${h+20}" role="img" aria-label="${stories[j][0]}"><defs><clipPath id="animal${j}" clipPathUnits="userSpaceOnUse"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath></defs><image width="1254" height="1254" href="savanna.png" clip-path="url(#animal${j})"/></svg>`
